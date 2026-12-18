@@ -47,6 +47,12 @@ export const LiveTranslationPanel: React.FC<LiveTranslationPanelProps> = ({
   const scheduledSourcesRef = useRef<Set<AudioBufferSourceNode>>(new Set());
 
   useEffect(() => {
+    if (window.location.hostname.endsWith('.github.io')) {
+      setIsStaticHost(true);
+      setServerConfigured(false);
+      return;
+    }
+
     fetch('./api/health')
       .then(async (res) => {
         const ct = res.headers.get('content-type') || '';
