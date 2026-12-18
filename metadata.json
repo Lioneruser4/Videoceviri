@@ -1,0 +1,6 @@
+{
+  "name": "KlipSöz — Otomatik Video Altyazı Stüdyosu",
+  "description": "Tarayıcı içi Whisper yapay zekası ile Azerbaycanca ve çok dilli otomatik altyazı oluşturma, OpusClip tarzı dinamik kelime vurgusu, SRT düzenleme, canlı sesli çeviri ve gömülü video dışa aktarma stüdyosu.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
